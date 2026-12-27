@@ -1,0 +1,11 @@
+/.quarto/
+/_site/
+/_generated/
+/_redirects
+/publications/*/
+!/publications/index.qmd
+update-report.md
+__pycache__/
+.DS_Store
+
+**/*.quarto_ipynb

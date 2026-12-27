@@ -1,0 +1,35 @@
+---
+title: Heart and metabolic health in severe mental illness
+description: Why people with severe mental illness have more heart disease and diabetes, and what could prevent it.
+order: 1
+image: /assets/img/tile-rp2yuxhb1mz0n8ykre950zlmqo4o.png
+image-alt: Heart and metabolic health in severe mental illness
+banner: /assets/img/banner-hs49r3bvik2bpggo6ji2mcbp9syy.png
+banner-alt: Illustration of a heart with a pulse line running through it
+project-id: heart-and-metabolic-health
+aliases:
+- /projects/1640-heart-and-metabolic-health-in-severe-mental-illness
+- /projects/1640
+keywords:
+- cardiovascular
+- cardiometabolic
+- metabolic
+- diabetes
+- hba1c
+- physical health
+- multimorbidity
+- health check
+---
+
+On average, people with severe mental illness die many years earlier than everyone else. Heart disease, diabetes and other physical illnesses explain much of the gap.
+
+We use linked NHS health records to study how these conditions develop, how well they are monitored and treated, and what could prevent them. Current work looks at:
+
+- **cardiovascular risk**: how best to predict heart disease and stroke in people with severe mental illness, and when to offer preventive medicines (our PROMISE project)
+- **weight and blood sugar**: how quickly they change after someone starts an antipsychotic
+- **physical health checks**: who gets the monitoring they need, and who misses out
+- **multiple conditions**: how physical illnesses cluster together, and whether they appear before or after a diagnosis of severe mental illness
+
+## Publications
+
+{{< include ../../_generated/projects/heart-and-metabolic-health.md >}}

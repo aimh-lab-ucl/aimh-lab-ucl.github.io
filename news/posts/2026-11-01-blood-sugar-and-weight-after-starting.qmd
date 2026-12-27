@@ -1,0 +1,10 @@
+---
+title: Blood sugar and weight after starting antipsychotics
+date: '2026-11-01'
+description: A Lancet Psychiatry study of 96,849 people with severe mental illness found that HbA1c and weight both rose fastest in the first 90 days of treatment.
+link: https://doi.org/10.1016/S2215-0366(26
+---
+
+A Lancet Psychiatry study of 96,849 people with severe mental illness found that HbA1c and weight both rose fastest in the first 90 days of treatment.
+
+[Read more](https://doi.org/10.1016/S2215-0366(26)

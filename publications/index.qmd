@@ -1,0 +1,39 @@
+---
+title: "Publications"
+description: "Publications and preprints from the aiMH Lab in the UCL Division of Psychiatry: mental health data science, pharmacoepidemiology and digital psychiatry."
+image: /assets/img/share/publications.png
+banner: /assets/img/banner-z4ai16t5tbotrtwcuio6l9sys67n.png
+banner-alt: "Illustration of an open book"
+---
+
+Publications and preprints from the aiMH Lab, spanning mental health data science, pharmacoepidemiology and digital psychiatry. The list is updated every week from ORCID and PubMed.
+
+```{=html}
+<div class="pub-tools">
+  <label class="visually-hidden" for="pub-search">Search publications</label>
+  <input id="pub-search" type="search" placeholder="Search by title, author, journal or year" autocomplete="off">
+  <span class="count" id="pub-count" aria-live="polite"></span>
+</div>
+```
+
+{{< include ../_generated/publications.md >}}
+
+```{=html}
+<script>
+(function () {
+  const box = document.getElementById('pub-search');
+  const count = document.getElementById('pub-count');
+  const items = Array.from(document.querySelectorAll('.pub-list .pub'));
+  const years = Array.from(document.querySelectorAll('.pub-year'));
+  function update() {
+    const q = box.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    let shown = 0;
+    items.forEach(li => { const ok = q.every(w => li.dataset.search.includes(w)); li.hidden = !ok; if (ok) shown++; });
+    years.forEach(h => { const list = h.nextElementSibling; const any = list && Array.from(list.children).some(li => !li.hidden); h.hidden = !any; if (list) list.hidden = !any; });
+    count.textContent = q.length ? shown + ' of ' + items.length + ' publications' : items.length + ' publications';
+  }
+  box.addEventListener('input', update);
+  update();
+})();
+</script>
+```

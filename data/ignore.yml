@@ -1,0 +1,11 @@
+# DOIs the weekly update should never add. Add a line here to leave a paper out for good.
+# Starting list (December 2026): works on the ORCID record that were deliberately not on the old site.
+- 10.2139/ssrn.6801459            # MDD global variation, SSRN preprint (under review)
+- 10.31234/osf.io/87cze_v1        # Social media and psychiatric diagnoses, PsyArXiv preprint
+- 10.1007/978-3-031-17299-1_4142  # Encyclopedia entry, same-sex behaviour and orientation
+- 10.1017/s2045796022000671       # Letter of response to Nabi et al. (lithium)
+- 10.1101/2020.10.29.20222174     # COVID-19 collateral, medRxiv preprint of the Lancet Digital Health paper
+- 10.26508/lsa.202000884          # Not Joseph Hayes's work (on ORCID by mistake)
+- 10.1080/0046760x.2019.1705403   # Not Joseph Hayes's work (on ORCID by mistake)
+- 10.1111/jors.12005              # Not Joseph Hayes's work (on ORCID by mistake)
+- 10.1007/978-94-007-0753-5_4142 # Encyclopedia entry (2014 edition)

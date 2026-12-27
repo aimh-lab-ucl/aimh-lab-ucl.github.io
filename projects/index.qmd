@@ -1,0 +1,19 @@
+---
+title: "Projects"
+description: "Research projects in the aiMH Lab at UCL: treatment choice, heart and metabolic health, GLP-1 medicines, NHS Talking Therapies, earlier diagnosis, digital mental health, TRANSFORM and NLFT CRIS."
+image: /assets/img/share/projects.png
+banner: /assets/img/banner-24lm5d0vcmcatkn9oqrzj6fd3tkb.png
+banner-alt: "Illustration of connected points"
+aliases: [/pages/11103-projects, /pages/11103]
+listing:
+  id: all-projects
+  contents: "*/index.qmd"
+  template: ../_listings/projects.ejs
+  sort: "order"
+  fields: [title, description, image, image-alt, order]
+---
+
+We use health records, digital tools and international partnerships to improve mental and physical health for people with mental illness.
+
+::: {#all-projects}
+:::

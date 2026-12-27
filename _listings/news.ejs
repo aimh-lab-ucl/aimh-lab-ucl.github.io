@@ -1,0 +1,13 @@
+```{=html}
+<ul class="news-list">
+<% for (const item of items) { %>
+<li class="news-item">
+<time datetime="<%= item.date %>"><%= item.date %></time>
+<div>
+<h3><a href="<%- item.path %>"><%= item.title %></a></h3>
+<p><%= item.description %></p>
+</div>
+</li>
+<% } %>
+</ul>
+```

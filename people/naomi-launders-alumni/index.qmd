@@ -1,0 +1,13 @@
+---
+title: Dr Naomi Launders
+role: (2019-2022) OHID funded PhD student, (2022-2025) Postdoctoral Research Fellow, (2025-2026) Senior Postdoctoral Research Fellow
+group: alumni
+order: 11
+image: /assets/img/people/naomi-launders-alumni.png
+description: Dr Naomi Launders, (2019-2022) OHID funded PhD student, (2022-2025) Postdoctoral Research Fellow, (2025-2026) Senior Postdoctoral Research Fellow. aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/7541-dr-naomi-launders
+- /people/7541
+---
+
+Naomi uses electronic health records to study physical health, health checks and hospital care in people with severe mental illness. She completed her PhD in the lab (2019-2022), and it won UCL's Michael King Prize.

@@ -1,0 +1,10 @@
+---
+title: 'New funding: MODIFY-SMI'
+date: '2026-12-18'
+description: From January 2027, Joseph Hayes will lead a two-year study of how GLP-1 medicines such as semaglutide affect the mental health of people with severe mental illness. It is funded by the UKRI Mental Health Platform.
+link: /projects/glp-1-medicines/
+---
+
+From January 2027, Joseph Hayes will lead a two-year study of how GLP-1 medicines such as semaglutide affect the mental health of people with severe mental illness. It is funded by the UKRI Mental Health Platform.
+
+[Read more](/projects/glp-1-medicines/)

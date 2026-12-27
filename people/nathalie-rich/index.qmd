@@ -1,0 +1,15 @@
+---
+title: Dr Nathalie Rich
+role: Postdoctoral Research Fellow (2025- )
+group: team
+order: 6
+image: /assets/img/people/nathalie-rich.png
+links:
+  Profile: https://profiles.ucl.ac.uk/80231-nathalie-rich
+description: Dr Nathalie Rich, Postdoctoral Research Fellow (2025- ). aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/5574-dr-nathalie-rich
+- /people/5574
+---
+
+Nathalie studies ethnic and migrant differences in the treatment of psychosis, using registry and health record data.

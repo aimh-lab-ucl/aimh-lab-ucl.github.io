@@ -1,0 +1,31 @@
+---
+title: Work with us
+banner: /assets/img/banner-rnvzhm1j7vsa519sjlxqrrdpftvj.png
+banner-alt: Illustration of a person and a plus sign
+description: PhD, postdoctoral and collaboration opportunities in the aiMH Lab at UCL.
+aliases:
+- /pages/2900-work
+- /pages/2900
+---
+
+The aiMH Lab uses large health datasets and digital methods to improve outcomes for people with mental health problems. We welcome enquiries from prospective PhD students, postdoctoral researchers and collaborators.
+
+### PhD students
+
+We particularly welcome students who want to learn and apply causal inference in epidemiology and machine learning. An MSc in epidemiology, public health, biostatistics or a related subject is desirable.
+
+To enquire, email <joseph.hayes@ucl.ac.uk> with:
+
+- a one-page outline of your PhD idea
+- your CV
+- how you plan to fund your studies
+
+Students normally secure their own funding, and several major funders offer competitive scholarships. Read more about [studying for a PhD in the UCL Division of Psychiatry](https://www.ucl.ac.uk/psychiatry/study).
+
+### Postdoctoral researchers and fellows
+
+If you are planning a fellowship application and would like to be based in the lab, email a short summary of your idea and your CV. Funded posts are advertised on the UCL jobs site.
+
+### Collaborators
+
+We work with clinicians, data scientists, people with lived experience, charities and industry. Email a few lines about your project to start a conversation.

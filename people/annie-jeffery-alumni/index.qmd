@@ -1,0 +1,15 @@
+---
+title: Dr Annie Jeffery
+role: (2019-2022) NIHR ARC North Thames PhD student
+group: alumni
+order: 12
+image: /assets/img/people/annie-jeffery-alumni.png
+links:
+  Profile: https://profiles.ucl.ac.uk/74470-annie-jeffery
+description: Dr Annie Jeffery, (2019-2022) NIHR ARC North Thames PhD student. aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/7542-dr-annie-jeffery
+- /people/7542
+---
+
+Annie studies treatment-resistant depression, metabolic health and social health, using causal inference and Bayesian methods. She completed her PhD in the lab (2019-2022).

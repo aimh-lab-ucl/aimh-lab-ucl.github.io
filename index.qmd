@@ -1,0 +1,68 @@
+---
+pagetitle: "aiMH Lab: Applied Informatics for Mental Health, UCL"
+description: "The aiMH Lab (Applied Informatics for Mental Health) is a research group in the Division of Psychiatry at University College London, led by Professor Joseph Hayes. We use health records, data science and digital tools to improve care for people with mental illness."
+image: /assets/img/share/home.png
+listing:
+  - id: home-news
+    contents: news/posts/*.qmd
+    template: _listings/news.ejs
+    sort: "date desc"
+    max-items: 3
+    date-format: "D MMM YYYY"
+    fields: [title, date, description, link]
+  - id: home-projects
+    contents: projects/*/index.qmd
+    template: _listings/projects.ejs
+    sort: "order"
+    fields: [title, description, image, image-alt, order]
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"ResearchOrganization","@id":"https://www.aimh-lab.com/#lab",
+     "name":"aiMH Lab","alternateName":["aiMH Lab (Applied Informatics for Mental Health)","Applied Informatics for Mental Health Lab"],
+     "url":"https://www.aimh-lab.com/","logo":"https://www.aimh-lab.com/assets/img/logo-mark.png",
+     "description":"Research group in the Division of Psychiatry at University College London using health records, data science and digital tools to improve care for people with mental illness.",
+     "parentOrganization":{"@type":"Organization","name":"Division of Psychiatry, University College London","url":"https://www.ucl.ac.uk/psychiatry/division-psychiatry","parentOrganization":{"@type":"CollegeOrUniversity","name":"University College London","url":"https://www.ucl.ac.uk/"}},
+     "founder":{"@type":"Person","@id":"https://www.aimh-lab.com/people/joseph-hayes/#person","name":"Joseph Hayes"},
+     "address":{"@type":"PostalAddress","streetAddress":"Maple House, 149 Tottenham Court Road","addressLocality":"London","postalCode":"W1T 7BN","addressCountry":"GB"},
+     "sameAs":["https://github.com/ucl-dop-mhds","https://profiles.ucl.ac.uk/29452-joseph-hayes"]}
+    </script>
+---
+
+<h1 class="visually-hidden">aiMH Lab: Applied Informatics for Mental Health, UCL</h1>
+
+::: {.home-hero}
+![](/assets/img/logo-wordmark.png){.wordmark fig-alt="aiMH Lab: applied informatics for Mental Health" width="1000" height="316"}
+
+::: {.lede}
+The **aiMH Lab** (Applied Informatics for Mental Health) is a research group in the Division of Psychiatry at University College London (UCL). We use data science and digital methods to improve outcomes for people with mental health problems.
+
+The lab is led by [Joseph Hayes](/people/joseph-hayes/), Professor of Psychiatry and Honorary Consultant Psychiatrist at North London NHS Foundation Trust.
+:::
+:::
+
+::: {.home-section}
+## Latest news <a class="more" href="/news/">All news</a>
+
+::: {#home-news}
+:::
+:::
+
+::: {.home-section}
+## Our projects <a class="more" href="/projects/">About our projects</a>
+
+::: {#home-projects}
+:::
+:::
+
+::: {.home-section}
+## Recent publications <a class="more" href="/publications/">All publications</a>
+
+{{< include _generated/recent.md >}}
+:::
+
+::: {.home-section .funders}
+## Funders and partners
+
+Our work is funded by UK Research and Innovation (including UKRI Future Leaders Fellowships, the UKRI Mental Health Platform and the Economic and Social Research Council), Wellcome, the National Institute for Health and Care Research (NIHR) and the Innovative Health Initiative. We work in partnership with North London NHS Foundation Trust and DATAMIND, the UK's health data research hub for mental health.
+:::

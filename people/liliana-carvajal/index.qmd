@@ -1,0 +1,13 @@
+---
+title: Liliana Carvajal
+role: PhD student, Karolinska Institutet and UNICEF (part-time, 2019- )
+group: phd
+order: 8
+image: /assets/img/people/liliana-carvajal.png
+description: Liliana Carvajal, PhD student, Karolinska Institutet and UNICEF (part-time, 2019- ). aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/1106-liliana-carvajal
+- /people/1106
+---
+
+Liliana works on measuring adolescent mental health at population level, including UNICEF's MMAP initiative. Her primary supervisor is at Karolinska Institutet, and Joseph Hayes is her secondary supervisor.

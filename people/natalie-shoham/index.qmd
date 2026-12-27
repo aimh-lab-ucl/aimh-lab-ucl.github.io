@@ -1,0 +1,13 @@
+---
+title: Dr Natalie Shoham
+role: (2020-2023) NIHR Clinical Fellow
+group: alumni
+order: 13
+image: /assets/img/people/natalie-shoham.png
+description: Dr Natalie Shoham, (2020-2023) NIHR Clinical Fellow. aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/1107-dr-natalie-shoham
+- /people/1107
+---
+
+[https://www.ucl.ac.uk/psychiatry/natalie-shoham](https://www.ucl.ac.uk/psychiatry/natalie-shoham)

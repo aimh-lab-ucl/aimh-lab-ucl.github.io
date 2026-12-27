@@ -1,0 +1,13 @@
+```{=html}
+<ul class="people-grid">
+<% for (const item of items) { %>
+<li class="person">
+<a href="<%- item.path %>">
+<% if (item.image) { %><img src="<%- item.image %>" alt="" width="120" height="120" loading="lazy"><% } else { %><span class="no-photo"></span><% } %>
+<span class="name"><%= item.title %></span>
+<span class="role"><%= item.role %></span>
+</a>
+</li>
+<% } %>
+</ul>
+```

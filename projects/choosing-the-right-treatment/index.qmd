@@ -1,0 +1,37 @@
+---
+title: Choosing the right treatment
+description: Using health records to predict which treatment is likely to work best for each person, with the fewest side effects.
+order: 0
+image: /assets/img/tile-95h5kn1sro6ef6zq426s4mplufgy.png
+image-alt: Choosing the right treatment
+banner: /assets/img/banner-98hz8k3xndd5q0p2o7e3q5rj3lis.png
+banner-alt: Illustration of one starting point branching into four paths, with one path highlighted
+project-id: choosing-the-right-treatment
+aliases:
+- /projects/1639-choosing-the-right-treatment
+- /projects/1639
+keywords:
+- lithium
+- treatment response
+- treatment selection
+- personalised
+- personalized
+- mood stabiliser
+- mood stabilizer
+- antipsychotic selection
+---
+
+People with schizophrenia, bipolar disorder and other severe mental illnesses often try several medicines before they find one that suits them. Average results from clinical trials say little about how one person will respond, or which side effects they will have.
+
+We use large sets of NHS health records, with names and addresses removed, to develop and test prediction models that could help patients and clinicians choose between treatments. Current work looks at:
+
+- which antipsychotic is likely to suit which person
+- who is most likely to gain weight on a particular antipsychotic
+- who does well on lithium and other long-term treatments for bipolar disorder
+- how the benefits and harms of common medicines compare in everyday care
+
+Wherever possible, we develop a model in one set of records and test it in another, so that we know how well it works for new patients. This work is part of our PrISM project (Predicting pharmacological treatment Response In Severe Mental illness).
+
+## Publications
+
+{{< include ../../_generated/projects/choosing-the-right-treatment.md >}}

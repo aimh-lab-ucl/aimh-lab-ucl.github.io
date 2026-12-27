@@ -1,0 +1,13 @@
+---
+title: Anna Tsaligopoulou
+role: SOC-B funded PhD student (2025- )
+group: phd
+order: 9
+image: /assets/img/people/anna-tsaligopoulou.png
+description: Anna Tsaligopoulou, SOC-B funded PhD student (2025- ). aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/4609-anna-tsaligopoulou
+- /people/4609
+---
+
+Anna is reviewing externally validated models that predict new mental health disorders.

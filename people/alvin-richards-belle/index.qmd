@@ -1,0 +1,13 @@
+---
+title: Dr Alvin Richards-Belle
+role: (2022-2025) Wellcome Trust funded PhD student
+group: alumni
+order: 14
+image: /assets/img/people/alvin-richards-belle.png
+description: Dr Alvin Richards-Belle, (2022-2025) Wellcome Trust funded PhD student. aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/1508-dr-alvin-richards-belle
+- /people/1508
+---
+
+[https://www.ucl.ac.uk/mental-health/people/al...](https://www.ucl.ac.uk/mental-health/people/alvin-richards-belle)

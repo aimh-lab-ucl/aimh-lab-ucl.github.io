@@ -1,0 +1,30 @@
+---
+title: 'NLFT CRIS: research using mental health records'
+description: Using anonymised records from North London NHS Foundation Trust, including clinicians' notes, to study the care and health of people using mental health services.
+order: 7
+image: /assets/img/tile-4jqp5mdcexj4akdp1uvrt8kpf2em.png
+image-alt: 'NLFT CRIS: research using mental health records'
+banner: /assets/img/banner-5wa00zvi7qgr457jz313hjanzsb2.png
+banner-alt: Illustration of an anonymised clinical record
+project-id: nlft-cris
+aliases:
+- /projects/8722-nlft-cris-research-using-mental-health-records
+- /projects/8722
+keywords:
+- camden and islington
+- camden & islington
+- clinical record interactive search
+- north london nhs
+---
+
+North London NHS Foundation Trust (NLFT, formerly Camden and Islington NHS Foundation Trust) has a research database built with CRIS (Clinical Record Interactive Search). It holds de-identified copies of the Trust's electronic health records. Each person is known only by a research ID: names, exact dates of birth, and hospital and NHS numbers are removed.
+
+CRIS can search the notes that clinicians write, not only coded fields such as diagnoses and medication. This lets us study parts of mental health care that coded data miss. The database is run in partnership with UCL and has ethical approval for research. Our data are also linked to national hospital admission, A&E and death records.
+
+We have used it to study antipsychotic polypharmacy and side effects, self-harm and suicidal thoughts after emergency department visits, mortality in people with dementia, and what happens after care from crisis teams.
+
+Trust patients can opt out of the research database by emailing <nlft.researchdatabase@nhs.net>. More information is on the [Trust's research database page](https://www.northlondonmentalhealth.nhs.uk/research-database-).
+
+## Publications
+
+{{< include ../../_generated/projects/nlft-cris.md >}}

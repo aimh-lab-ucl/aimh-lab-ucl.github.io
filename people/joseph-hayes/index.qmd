@@ -1,0 +1,23 @@
+---
+title: Prof Joseph Hayes
+role: Professor of Psychiatry, UKRI Future Leaders Fellow and lab lead
+group: team
+order: 0
+image: /assets/img/people/joseph-hayes.png
+links:
+  Profile: https://profiles.ucl.ac.uk/29452-joseph-hayes
+description: Prof Joseph Hayes, Professor of Psychiatry, UKRI Future Leaders Fellow and lab lead. aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/1080-prof-joseph-hayes
+- /people/1080
+---
+
+Joseph Hayes is a Professor of Psychiatry and UKRI Future Leaders Fellow at the Division of Psychiatry, UCL. He is an honorary consultant psychiatrist in North London NHS Foundation Trust and an honorary public health consultant at the Office for Health Improvement and Disparities. He is a Co-founder of [juli Health](http://www.juli.co).
+
+He studied medicine at the University of Bristol and trained in psychiatry in Oxford and North London. He has an MSc in epidemiology from the London School of Hygiene and Tropical Medicine and a PhD in psychiatric epidemiology. He has previously held prestigious fellowships from the Medical Research Council, National Institute for Health Research and Wellcome Trust. He is associate editor of the British Journal of Psychiatry and the International Journal of Bipolar Disorders. He is current [chair of the MQ Data Science Committee](https://www.mqmentalhealth.org/joseph-hayes/) and [Mental & Physical Health lead for DATAMIND](https://datamind.org.uk/portfolio/professor-joseph-hayes/). 
+
+He has acted as a consultant for television programmes about mental health for the BBC and Channel 4. He sat on the World Economic Forum Global Future Council on Mental Health. He was a founding member of the Royal College of Psychiatrists Sustainability Committee and sits on the Academy of Medical Royal Colleges Choosing Wisely Committee. He has been the recipient of a number of research awards from the Royal College of Psychiatrists and is invited to talk internationally. 
+
+His research focuses on the use of large electronic health record, register and ecological momentary assessment data to understand the aetiology, treatment and prognosis of mental illness. Working in collaboration with researchers at the Alan Turing Institute, University of Oxford, London School of Hygiene and Tropical Medicine, Kings College London, University of Copenhagen, Karolinska Institute, KTH Royal Institute of Technology, Vanderbilt University, and the University of Hong Kong to develop predictive and causal inference machine learning models to improve mental health outcomes.
+
+His research is cited in international policy documents and treatment guidelines, including the World Health Organisation, National Institute for Health and Care Excellence and the American Psychiatric Association.

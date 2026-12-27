@@ -1,0 +1,13 @@
+---
+title: Dr Tom Metherell
+role: (2023-2026) Wellcome-funded PhD student
+group: alumni
+order: 15
+image: /assets/img/people/tom-metherell.png
+description: Dr Tom Metherell, (2023-2026) Wellcome-funded PhD student. aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/3126-dr-tom-metherell
+- /people/3126
+---
+
+Tom studied social media use and adolescent mental health, and better ways to measure the link.

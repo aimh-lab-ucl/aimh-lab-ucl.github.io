@@ -1,0 +1,27 @@
+---
+title: 'NHS Talking Therapies: who benefits from therapy'
+description: Using national NHS Talking Therapies records linked to hospital data to understand who benefits from psychological therapy for depression and anxiety.
+order: 3
+image: /assets/img/tile-vghf6c7fnwtqn1mbiak0g3ixbapw.png
+image-alt: 'NHS Talking Therapies: who benefits from therapy'
+banner: /assets/img/banner-4y618kpe30sr3lwpvrz7v2xr1lb8.png
+banner-alt: Illustration of two speech bubbles
+project-id: nhs-talking-therapies
+aliases:
+- /projects/8723-nhs-talking-therapies-who-benefits-from-therapy
+- /projects/8723
+keywords:
+- talking therapies
+- iapt
+- improving access to psychological therapies
+---
+
+NHS Talking Therapies for anxiety and depression (formerly Improving Access to Psychological Therapies, IAPT) offers psychological therapy for depression and anxiety across England. Its national database holds every referral since 2012, including depression (PHQ-9) and anxiety (GAD-7) scores at the start and end of treatment.
+
+With colleagues in UCL's Research Department of Clinical, Educational and Health Psychology, we use these records linked to Hospital Episode Statistics, which cover hospital admissions, outpatient appointments and A&E visits across England. This lets us study how physical health, including heart disease, relates to people's outcomes in therapy, and whether outcomes differ by ethnicity, gender and deprivation. The aim is to help services work better for the people who currently benefit least.
+
+This work is funded by DATAMIND, Wellcome and the Medical Research Foundation.
+
+## Publications
+
+{{< include ../../_generated/projects/nhs-talking-therapies.md >}}

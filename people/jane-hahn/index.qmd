@@ -1,0 +1,15 @@
+---
+title: Dr Jane Hahn
+role: Postdoctoral Research Fellow (2025- )
+group: team
+order: 7
+image: /assets/img/people/jane-hahn.png
+links:
+  Profile: https://profiles.ucl.ac.uk/81037-jane-hahn
+description: Dr Jane Hahn, Postdoctoral Research Fellow (2025- ). aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/5578-dr-jane-hahn
+- /people/5578
+---
+
+Jane works on DATAMIND, studying inequalities where depression and anxiety meet cardiovascular disease and cancer. Her UCL PhD was on childhood risk factors for eating disorder symptoms.

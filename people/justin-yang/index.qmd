@@ -1,0 +1,15 @@
+---
+title: Dr Justin Yang
+role: Senior Research Fellow and UKRI Mental Health Platform Fellow (2025- )
+group: team
+order: 5
+image: /assets/img/people/justin-yang.png
+links:
+  Profile: https://profiles.ucl.ac.uk/75514-justin-yang
+description: Dr Justin Yang, Senior Research Fellow and UKRI Mental Health Platform Fellow (2025- ). aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/5573-dr-justin-yang
+- /people/5573
+---
+
+Justin links health, addiction, education and social care records to show where complex mental health needs go unmet. His PhD is from Cambridge.

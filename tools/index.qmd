@@ -1,0 +1,24 @@
+---
+title: Tools
+banner: /assets/img/banner-u8v2k4ywzmgj62v955qxcw1r8t4t.png
+banner-alt: Illustration of code brackets
+description: Code lists, Shiny apps and harmonisation tools from the aiMH Lab at UCL.
+aliases:
+- /pages/11113-tools
+- /pages/11113
+---
+
+Code lists and apps from our research.
+
+## Code lists
+
+All our code lists are in our [phenotype code list catalogue](https://ucl-dop-mhds.github.io/ucl-dop-phenotype-codelists-site/). You can browse code lists by dataset and phenotype, download each one as a CSV file, and download the R code used to make it. The code is on our [GitHub](https://github.com/ucl-dop-mhds).
+
+## Shiny apps
+
+- [Prescribing in newly diagnosed bipolar disorder](https://dop-mhds.shinyapps.io/bpd-prescribing-uk-shiny/): interactive charts of how prescribing changes after a new diagnosis of bipolar disorder in the UK, 2000 to 2022. It goes with our paper "Psychiatric prescribing patterns in patients with newly diagnosed bipolar disorder in the UK: 2000 to 2022".
+- [Antipsychotic weight change: prediction model explorer](https://dop-mhds.shinyapps.io/apiwg-research-explorer/): shows how our model of weight change after starting an antipsychotic behaves for hypothetical people. It is for research and education only and must not be used to guide prescribing.
+
+## Harmonising measures
+
+[Harmony](https://harmonydata.ac.uk) is a free tool for matching questionnaire items across studies. We use it in the [TRANSFORM project](/projects/transform/).

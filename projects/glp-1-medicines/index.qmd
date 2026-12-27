@@ -1,0 +1,40 @@
+---
+title: GLP-1 medicines and drug repurposing
+description: How medicines for diabetes, weight and heart disease affect mental health, including our MODIFY-SMI study.
+order: 2
+image: /assets/img/tile-45xfgihgm4vjizvjlzsexjlq6e9o.png
+image-alt: GLP-1 medicines and drug repurposing
+banner: /assets/img/banner-15qgjwk0lhawpwt31jmk3119pnuo.png
+banner-alt: Illustration of a medicine capsule on a chain of beads
+project-id: glp-1-medicines
+aliases:
+- /projects/1641-glp-1-medicines-and-drug-repurposing
+- /projects/1641
+keywords:
+- glp-1
+- glucagon-like
+- semaglutide
+- statin
+- calcium channel
+- metformin
+- repurpos
+- target trial
+---
+
+### MODIFY-SMI: GLP-1 medicines and mental health
+
+GLP-1 medicines such as semaglutide help with weight loss and diabetes, two common problems for people with severe mental illness. We do not yet know enough about how these medicines affect mental health.
+
+MODIFY-SMI (Mechanisms Of DIFferential psYchiatric response to GLP-1 receptor agonists in Severe Mental Illness) will use NHS health records to find out why people respond differently, and who may be at risk of becoming more unwell. It looks at four possible explanations: rapid weight loss, inflammation, interactions with psychiatric medicines, and differences between patients. We aim to produce a simple online tool to support prescribing decisions.
+
+The project runs from January 2027 to December 2028. It is led by Joseph Hayes with colleagues at the University of Edinburgh, and is funded by a UKRI Mental Health Platform Collaboration and Innovation Award. [Read more on the Mental Health Platform website](https://www.mentalhealthplatform.ac.uk/collaboration-and-innovation-current-projects).
+
+### New uses for existing medicines
+
+Some medicines for heart disease and diabetes may also improve mental health. We test this using target trial emulation, which applies the design of a clinical trial to health records. It is quicker and cheaper than a trial, and includes people who are often left out of them.
+
+So far we have studied statins, calcium channel blockers and metformin. The results help to show which medicines are worth testing in a full clinical trial.
+
+## Publications
+
+{{< include ../../_generated/projects/glp-1-medicines.md >}}

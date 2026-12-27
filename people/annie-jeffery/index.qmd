@@ -1,0 +1,15 @@
+---
+title: Dr Annie Jeffery
+role: Senior Research Fellow and UKRI Mental Health Platform Fellow (2025- )
+group: team
+order: 4
+image: /assets/img/people/annie-jeffery.png
+links:
+  Profile: https://profiles.ucl.ac.uk/74470-annie-jeffery
+description: Dr Annie Jeffery, Senior Research Fellow and UKRI Mental Health Platform Fellow (2025- ). aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/5572-dr-annie-jeffery
+- /people/5572
+---
+
+Annie studies treatment-resistant depression, metabolic health and social health, using causal inference and Bayesian methods. She completed her PhD in the lab (2019-2022).

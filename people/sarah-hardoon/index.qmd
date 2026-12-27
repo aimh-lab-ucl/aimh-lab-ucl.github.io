@@ -1,0 +1,15 @@
+---
+title: Dr Sarah Hardoon
+role: Senior Research Fellow in epidemiology, statistics and machine learning (2022- )
+group: team
+order: 2
+image: /assets/img/people/sarah-hardoon.png
+links:
+  Profile: https://profiles.ucl.ac.uk/7523-sarah-hardoon
+description: Dr Sarah Hardoon, Senior Research Fellow in epidemiology, statistics and machine learning (2022- ). aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/1081-dr-sarah-hardoon
+- /people/1081
+---
+
+Sarah applies statistical methods to medical research. She began in cardiovascular disease and diabetes, and now focuses on severe mental illness.

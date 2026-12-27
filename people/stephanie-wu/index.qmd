@@ -1,0 +1,15 @@
+---
+title: Dr Stephanie Wu
+role: Postdoctoral Research Fellow and Biostatistician (2025- )
+group: team
+order: 3
+image: /assets/img/people/stephanie-wu.png
+links:
+  Profile: https://profiles.ucl.ac.uk/103633-stephanie-wu
+description: Dr Stephanie Wu, Postdoctoral Research Fellow and Biostatistician (2025- ). aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/4608-dr-stephanie-wu
+- /people/4608
+---
+
+Stephanie uses statistics and machine learning on real-world data to improve physical health in severe mental illness. Her PhD in biostatistics is from Harvard.

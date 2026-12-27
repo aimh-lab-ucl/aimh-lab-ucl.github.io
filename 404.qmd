@@ -1,0 +1,8 @@
+---
+title: "Page not found"
+description: "This page could not be found."
+---
+
+Sorry, this page could not be found. It may have moved when the site was rebuilt.
+
+Try the [home page](/), [publications](/publications/), [projects](/projects/) or [people](/people/).

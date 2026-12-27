@@ -1,0 +1,10 @@
+---
+title: TRANSFORM launches
+date: '2026-12-02'
+description: UCL is one of 30 partners in a new five-year European project on reward, motivation and impulsivity in depression, Alzheimer's disease and obesity. We will help to make measures comparable across studies.
+link: /projects/transform/
+---
+
+UCL is one of 30 partners in a new five-year European project on reward, motivation and impulsivity in depression, Alzheimer's disease and obesity. We will help to make measures comparable across studies.
+
+[Read more](/projects/transform/)

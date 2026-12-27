@@ -1,0 +1,15 @@
+---
+title: Dr Aaron Kandola
+role: (2018-2021) ESRC PhD student
+group: alumni
+order: 10
+image: /assets/img/people/aaron-kandola.png
+description: Dr Aaron Kandola, (2018-2021) ESRC PhD student. aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/1108-dr-aaron-kandola
+- /people/1108
+---
+
+[https://www.ucl.ac.uk/psychiatry/aaron-kandola](https://www.ucl.ac.uk/psychiatry/aaron-kandola)
+
+Aaron is now a postdoctoral research fellow in the  MRC Unit for Lifelong Health and Ageing, UCL and senior data scientist at juli Health

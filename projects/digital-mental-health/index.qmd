@@ -1,0 +1,43 @@
+---
+title: Digital mental health
+description: Using phones, wearables and online therapy to understand and support mental health.
+order: 5
+image: /assets/img/tile-ykmxx0ozz59y85n1z5l5dh8vkicz.png
+image-alt: Digital mental health
+banner: /assets/img/banner-o61c9wi86kd708a2qfp375oj8xxv.png
+banner-alt: Illustration of a phone showing a symptom chart and sending a signal
+project-id: digital-mental-health
+aliases:
+- /projects/2079-digital-mental-health
+- /projects/2079
+keywords:
+- ecological momentary
+- smartphone
+- digital
+- wearable
+- remote monitoring
+- online therapy
+- self-management platform
+---
+
+### Tracking symptoms in daily life
+
+We ask people to record their mood and symptoms on their phones as they go about their lives, an approach known as ecological momentary assessment. We combine this with data from phones and wearables, such as sleep and activity, and with information about weather and air pollution. This shows how symptoms change from day to day, and what affects them.
+
+Much of this work uses [juli](https://www.juli.co/), a digital platform for people with long-term conditions such as depression, bipolar disorder, asthma and migraine. We have tested juli in randomised trials for depression and asthma.
+
+### Future Focus
+
+We are developing Future Focus, an app to help university students plan, organise and manage their time. We are now preparing to test it in a randomised trial.
+
+### Online therapy for young people
+
+Young people aged 16 to 25 have the poorest results of any group referred to NHS Talking Therapies. [A lost generation?](https://wellcome.org/research-funding/funding-portfolio/funded-grants/lost-generation-scaling-ipdt-transform-mental) is a Wellcome-funded project, led by Prof Nick Midgley, that is preparing an internet-based psychodynamic therapy for young people with low mood so that NHS services can offer it. We are working on the digital platform.
+
+### Declaration of interest
+
+Joseph Hayes is co-founder and Chief Medical Officer of juli Health, the company behind juli. juli Health also provides the technology for Future Focus and the online therapy project.
+
+## Publications
+
+{{< include ../../_generated/projects/digital-mental-health.md >}}

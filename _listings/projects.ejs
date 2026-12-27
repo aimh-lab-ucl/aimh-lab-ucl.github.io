@@ -1,0 +1,12 @@
+```{=html}
+<ul class="project-grid">
+<% for (const item of items) { %>
+<li class="project-tile">
+<a href="<%- item.path %>">
+<img src="<%- item.image %>" alt="<%= item['image-alt'] || item.title %>" width="1600" height="427" loading="lazy">
+<p><%= item.description %></p>
+</a>
+</li>
+<% } %>
+</ul>
+```

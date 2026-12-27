@@ -1,0 +1,13 @@
+---
+title: Dr Naomi Launders
+role: Associate Professor (2026- )
+group: team
+order: 1
+image: /assets/img/people/naomi-launders.png
+description: Dr Naomi Launders, Associate Professor (2026- ). aiMH Lab, UCL Division of Psychiatry.
+aliases:
+- /people/1507-dr-naomi-launders
+- /people/1507
+---
+
+Naomi uses electronic health records to study physical health, health checks and hospital care in people with severe mental illness. She completed her PhD in the lab (2019-2022), and it won UCL's Michael King Prize.

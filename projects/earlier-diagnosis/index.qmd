@@ -1,0 +1,36 @@
+---
+title: Earlier, more accurate diagnosis
+description: Looking for the early signs of severe mental illness, so that people can be diagnosed and supported sooner.
+order: 4
+image: /assets/img/tile-5le77zw3bqbd8b2hp99gpgwpc0wp.png
+image-alt: Earlier, more accurate diagnosis
+banner: /assets/img/banner-3tlfvdp94exj4p3ayvzelw9gq2mg.png
+banner-alt: Illustration of a magnifying glass finding early signs along several timelines that lead to a diagnosis
+project-id: earlier-diagnosis
+aliases:
+- /projects/1642-earlier-more-accurate-diagnosis
+- /projects/1642
+keywords:
+- prodrom
+- antecedent
+- early detection
+- misdiagnos
+- delayed diagnosis
+- visual acuity
+- psychotic experiences
+---
+
+Many people live with symptoms for years before they get the right diagnosis, and diagnoses often change. Someone first told they have psychosis, for example, may later be diagnosed with bipolar disorder or schizophrenia. Recognising illness earlier would mean earlier treatment.
+
+We study:
+
+- **early signs**: the mental, physical and neurodevelopmental conditions recorded in health records before someone is diagnosed with severe mental illness
+- **misdiagnosis and delay**: how to define and measure missed or late diagnoses of psychiatric and neurodevelopmental conditions
+- **prediction models**: how well existing tools predict who will develop a mental illness, and whether they are ready to use in practice
+- **risk factors**: links between psychosis and other conditions, such as poor eyesight and neurological illness
+
+We also check how accurately mental health conditions are recorded in GP records, because all of this research depends on it.
+
+## Publications
+
+{{< include ../../_generated/projects/earlier-diagnosis.md >}}

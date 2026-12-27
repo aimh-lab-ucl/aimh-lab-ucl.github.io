@@ -1,0 +1,40 @@
+---
+title: 'TRANSFORM: reward and motivation across conditions'
+description: A five-year European project on reward, motivation and impulsivity in depression, Alzheimer’s disease and obesity.
+order: 6
+image: /assets/img/tile-8p8pj6jzhv9p9n7228pqgij2vr56.png
+image-alt: 'TRANSFORM: reward and motivation across conditions'
+banner: /assets/img/banner-q3rjdr89t4z1gqdml9qwwbs36o7a.png
+banner-alt: Illustration of three overlapping circles with a shared centre
+project-id: transform
+aliases:
+- /projects/8720-transform-reward-and-motivation-across-conditions
+- /projects/8720
+keywords:
+- harmonis
+- harmoniz
+- reward processing
+- anhedonia
+---
+
+Problems with motivation, reward and impulse control happen in many conditions, including depression, Alzheimer’s disease and obesity. [TRANSFORM](https://transform-ihi.eu/) asks whether these symptoms share the same biological causes, whatever the diagnosis. The aim is earlier diagnosis and treatment that is better matched to each person.
+
+TRANSFORM is a partnership of 30 organisations, coordinated by the University of Groningen. It began in December 2026 and runs for five years.
+
+### What UCL is doing
+
+Studies often use different questionnaires to measure the same thing, which makes their results hard to combine. UCL co-leads the work to make measures of reward, motivation and impulsivity comparable across the TRANSFORM studies.
+
+We will use [Harmony](https://harmonydata.ac.uk), a free, open-source tool that uses language models to match similar questions from different questionnaires. Harmony was developed through research grants led jointly by UCL and Ulster University.
+
+UCL is also contributing to the project’s secure data platform, which lets researchers analyse data from many studies together.
+
+### Funding
+
+This project is supported by the Innovative Health Initiative Joint Undertaking (IHI JU) under grant agreement No 101300141. The JU receives support from the European Union’s Horizon Europe research and innovation programme and COCIR, EFPIA, Europa Bio, MedTech Europe, Vaccines Europe, and from contributing partner Wellcome.
+
+Views and opinions expressed are however those of the author(s) only and do not necessarily reflect those of the aforementioned parties. Neither of the aforementioned parties can be held responsible for them.
+
+## Publications
+
+{{< include ../../_generated/projects/transform.md >}}
