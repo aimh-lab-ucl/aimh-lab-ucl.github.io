@@ -10,7 +10,7 @@ project-id: digital-mental-health
 aliases:
 - /projects/2079-digital-mental-health
 - /projects/2079
-keywords:
+match-terms:
 - ecological momentary
 - smartphone
 - digital

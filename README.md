@@ -51,7 +51,7 @@ To run the check yourself: *Actions* tab → *Weekly publications update* → *R
 
 ### Project pages
 
-Each project is a folder in `projects/`. The fields at the top set the tile on the home and Projects pages (`image`, `description`, `order`), the banner illustration (`banner`) and the `keywords` the weekly update uses to suggest which project a new paper belongs to.
+Each project is a folder in `projects/`. The fields at the top set the tile on the home and Projects pages (`image`, `description`, `order`), the banner illustration (`banner`) and the `match-terms` the weekly update uses to suggest which project a new paper belongs to.
 
 ## Preview on your own computer
 

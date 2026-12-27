@@ -10,7 +10,7 @@ project-id: transform
 aliases:
 - /projects/8720-transform-reward-and-motivation-across-conditions
 - /projects/8720
-keywords:
+match-terms:
 - harmonis
 - harmoniz
 - reward processing

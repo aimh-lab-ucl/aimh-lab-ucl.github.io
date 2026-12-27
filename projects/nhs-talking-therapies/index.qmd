@@ -10,7 +10,7 @@ project-id: nhs-talking-therapies
 aliases:
 - /projects/8723-nhs-talking-therapies-who-benefits-from-therapy
 - /projects/8723
-keywords:
+match-terms:
 - talking therapies
 - iapt
 - improving access to psychological therapies

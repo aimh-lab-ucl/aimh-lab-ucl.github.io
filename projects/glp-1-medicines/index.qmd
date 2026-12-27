@@ -10,7 +10,7 @@ project-id: glp-1-medicines
 aliases:
 - /projects/1641-glp-1-medicines-and-drug-repurposing
 - /projects/1641
-keywords:
+match-terms:
 - glp-1
 - glucagon-like
 - semaglutide

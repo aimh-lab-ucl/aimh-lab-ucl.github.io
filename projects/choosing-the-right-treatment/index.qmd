@@ -10,7 +10,7 @@ project-id: choosing-the-right-treatment
 aliases:
 - /projects/1639-choosing-the-right-treatment
 - /projects/1639
-keywords:
+match-terms:
 - lithium
 - treatment response
 - treatment selection

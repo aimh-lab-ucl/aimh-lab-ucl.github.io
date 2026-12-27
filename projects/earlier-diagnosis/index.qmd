@@ -10,7 +10,7 @@ project-id: earlier-diagnosis
 aliases:
 - /projects/1642-earlier-more-accurate-diagnosis
 - /projects/1642
-keywords:
+match-terms:
 - prodrom
 - antecedent
 - early detection

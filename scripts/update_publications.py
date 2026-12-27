@@ -384,8 +384,8 @@ def load_project_keywords():
     for f in (ROOT / "projects").glob("*/index.qmd"):
         m = re.search(r"^---\n(.*?)\n---", f.read_text(), re.S)
         meta = yaml.safe_load(m.group(1)) if m else {}
-        if meta.get("keywords"):
-            out[meta.get("project-id", f.parent.name)] = [k.lower() for k in meta["keywords"]]
+        if meta.get("match-terms"):
+            out[meta.get("project-id", f.parent.name)] = [k.lower() for k in meta["match-terms"]]
     return out
 
 

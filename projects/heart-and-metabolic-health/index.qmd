@@ -10,7 +10,7 @@ project-id: heart-and-metabolic-health
 aliases:
 - /projects/1640-heart-and-metabolic-health-in-severe-mental-illness
 - /projects/1640
-keywords:
+match-terms:
 - cardiovascular
 - cardiometabolic
 - metabolic

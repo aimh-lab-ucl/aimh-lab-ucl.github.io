@@ -10,7 +10,7 @@ project-id: nlft-cris
 aliases:
 - /projects/8722-nlft-cris-research-using-mental-health-records
 - /projects/8722
-keywords:
+match-terms:
 - camden and islington
 - camden & islington
 - clinical record interactive search

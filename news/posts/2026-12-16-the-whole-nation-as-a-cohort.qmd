@@ -2,9 +2,9 @@
 title: The whole nation as a cohort
 date: '2026-12-16'
 description: Joseph Hayes is a co-author on Atlas for Health, published in the Lancet. It maps more than 5,000 diseases in almost 57 million people in England on the eve of the pandemic.
-link: https://doi.org/10.1016/S0140-6736(26
+link: https://doi.org/10.1016/S0140-6736(26)01478-9
 ---
 
 Joseph Hayes is a co-author on Atlas for Health, published in the Lancet. It maps more than 5,000 diseases in almost 57 million people in England on the eve of the pandemic.
 
-[Read more](https://doi.org/10.1016/S0140-6736(26)
+[Read more](<https://doi.org/10.1016/S0140-6736(26)01478-9>)
