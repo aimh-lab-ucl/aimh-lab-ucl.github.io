@@ -1,5 +1,4 @@
 -- Page furniture driven by front matter:
---   banner / banner-alt   illustration directly under the page title
 --   role / image / links  header on a person's page
 --   date / link           date line on a news item
 local function esc(s) return (s:gsub('&','&amp;'):gsub('"','&quot;'):gsub('<','&lt;'):gsub('>','&gt;')) end
@@ -16,10 +15,6 @@ function Pandoc(doc)
   local m = doc.meta
   local input = quarto and quarto.doc and quarto.doc.input_file or ''
   local pre = {}
-  if m.banner then
-    table.insert(pre, pandoc.RawBlock('html', '<img class="page-banner" src="' .. esc(str(m.banner)) ..
-      '" alt="' .. esc(m['banner-alt'] and str(m['banner-alt']) or '') .. '" width="1600" height="213">'))
-  end
   if m.role and m.group then
     local h = '<div class="person-header">'
     if m.image then h = h .. '<img src="' .. esc(str(m.image)) .. '" alt="' .. esc(str(m.title)) .. '" width="150" height="150">' else h = h .. '<span></span>' end

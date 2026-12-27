@@ -1,11 +1,12 @@
 ---
 title: Work with us
-banner: /assets/img/banner-rnvzhm1j7vsa519sjlxqrrdpftvj.png
-banner-alt: Illustration of a person and a plus sign
 description: PhD, postdoctoral and collaboration opportunities in the aiMH Lab at UCL.
 aliases:
 - /pages/2900-work
 - /pages/2900
+image: /assets/img/share/work-with-us.png
+art: work
+colour: lilac
 ---
 
 The aiMH Lab uses large health datasets and digital methods to improve outcomes for people with mental health problems. We welcome enquiries from prospective PhD students, postdoctoral researchers and collaborators.

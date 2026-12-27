@@ -2,8 +2,6 @@
 title: "People"
 description: "The team behind the aiMH Lab at UCL's Division of Psychiatry, led by Professor Joseph Hayes."
 image: /assets/img/share/people.png
-banner: /assets/img/banner-2toiyqy0av8nbqjvx9ujlgh8rp41.png
-banner-alt: "Illustration of three people"
 listing:
   - id: team
     contents: "*/index.qmd"
@@ -20,9 +18,11 @@ listing:
   - id: alumni
     contents: "*/index.qmd"
     include: {group: alumni}
-    template: ../_listings/alumni.ejs
+    template: ../_listings/people.ejs
     sort: "order"
-    fields: [title, role, order, group]
+    fields: [title, role, image, order, group]
+art: people
+colour: plum
 ---
 
 The team behind the aiMH Lab at UCL's Division of Psychiatry, using data science and digital methods to improve outcomes for people with mental health problems.

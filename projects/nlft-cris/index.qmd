@@ -2,10 +2,6 @@
 title: 'NLFT CRIS: research using mental health records'
 description: Using anonymised records from North London NHS Foundation Trust, including clinicians' notes, to study the care and health of people using mental health services.
 order: 7
-image: /assets/img/tile-4jqp5mdcexj4akdp1uvrt8kpf2em.png
-image-alt: 'NLFT CRIS: research using mental health records'
-banner: /assets/img/banner-5wa00zvi7qgr457jz313hjanzsb2.png
-banner-alt: Illustration of an anonymised clinical record
 project-id: nlft-cris
 aliases:
 - /projects/8722-nlft-cris-research-using-mental-health-records
@@ -15,6 +11,9 @@ match-terms:
 - camden & islington
 - clinical record interactive search
 - north london nhs
+art: cris
+colour: teal
+image: /assets/img/share/nlft-cris.png
 ---
 
 North London NHS Foundation Trust (NLFT, formerly Camden and Islington NHS Foundation Trust) has a research database built with CRIS (Clinical Record Interactive Search). It holds de-identified copies of the Trust's electronic health records. Each person is known only by a research ID: names, exact dates of birth, and hospital and NHS numbers are removed.

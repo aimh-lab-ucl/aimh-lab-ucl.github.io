@@ -1,4 +1,4 @@
-"""Runs after `quarto render`: turns Quarto's alias pages into proper redirects.
+"""Runs after `quarto render`: turns Quarto's alias pages into proper redirects, then applies the design (theme.py).
 
 Quarto writes a small JavaScript redirect for every old Owlstown address listed under
 `aliases`. This adds an instant meta refresh and a canonical link (which search engines
@@ -7,6 +7,10 @@ treat as a permanent move), and keeps those addresses out of the sitemap.
 import os
 import pathlib
 import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import theme
 
 SITE = "https://www.aimh-lab.com"
 OUT = pathlib.Path(os.environ.get("QUARTO_PROJECT_OUTPUT_DIR", "_site"))
@@ -38,3 +42,4 @@ if sm.exists():
     xml = xml.replace("/index.html</loc>", "/</loc>")
     sm.write_text(xml)
 print(f"post_render.py: {len(moved)} redirects")
+theme.apply(OUT)

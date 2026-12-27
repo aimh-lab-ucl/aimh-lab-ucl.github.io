@@ -2,8 +2,6 @@
 title: "News"
 description: "News from the aiMH Lab at UCL: new papers, funding, projects and people."
 image: /assets/img/share/news.png
-banner: /assets/img/banner-mhayzmptynevb2qzwdilqjdel4gr.png
-banner-alt: "Illustration of a newspaper"
 aliases: [/highlights]
 listing:
   id: news
@@ -16,7 +14,11 @@ listing:
     title: "aiMH Lab news"
     description: "News from the aiMH Lab (Applied Informatics for Mental Health), UCL"
     type: full
+art: news
+colour: teal
 ---
+
+New papers, funding, projects and people.
 
 ::: {#news}
 :::

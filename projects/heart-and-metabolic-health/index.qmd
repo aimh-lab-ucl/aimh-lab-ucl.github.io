@@ -2,10 +2,6 @@
 title: Heart and metabolic health in severe mental illness
 description: Why people with severe mental illness have more heart disease and diabetes, and what could prevent it.
 order: 1
-image: /assets/img/tile-rp2yuxhb1mz0n8ykre950zlmqo4o.png
-image-alt: Heart and metabolic health in severe mental illness
-banner: /assets/img/banner-hs49r3bvik2bpggo6ji2mcbp9syy.png
-banner-alt: Illustration of a heart with a pulse line running through it
 project-id: heart-and-metabolic-health
 aliases:
 - /projects/1640-heart-and-metabolic-health-in-severe-mental-illness
@@ -19,6 +15,9 @@ match-terms:
 - physical health
 - multimorbidity
 - health check
+art: heart
+colour: teal
+image: /assets/img/share/heart-and-metabolic-health.png
 ---
 
 On average, people with severe mental illness die many years earlier than everyone else. Heart disease, diabetes and other physical illnesses explain much of the gap.

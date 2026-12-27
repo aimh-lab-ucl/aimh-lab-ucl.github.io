@@ -1,11 +1,12 @@
 ---
 title: Tools
-banner: /assets/img/banner-u8v2k4ywzmgj62v955qxcw1r8t4t.png
-banner-alt: Illustration of code brackets
 description: Code lists, Shiny apps and harmonisation tools from the aiMH Lab at UCL.
 aliases:
 - /pages/11113-tools
 - /pages/11113
+image: /assets/img/share/tools.png
+art: tools
+colour: mint
 ---
 
 Code lists and apps from our research.

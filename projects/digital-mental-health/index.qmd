@@ -2,10 +2,6 @@
 title: Digital mental health
 description: Using phones, wearables and online therapy to understand and support mental health.
 order: 5
-image: /assets/img/tile-ykmxx0ozz59y85n1z5l5dh8vkicz.png
-image-alt: Digital mental health
-banner: /assets/img/banner-o61c9wi86kd708a2qfp375oj8xxv.png
-banner-alt: Illustration of a phone showing a symptom chart and sending a signal
 project-id: digital-mental-health
 aliases:
 - /projects/2079-digital-mental-health
@@ -18,6 +14,9 @@ match-terms:
 - remote monitoring
 - online therapy
 - self-management platform
+art: phone
+colour: plum
+image: /assets/img/share/digital-mental-health.png
 ---
 
 ### Tracking symptoms in daily life

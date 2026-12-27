@@ -2,10 +2,6 @@
 title: GLP-1 medicines and drug repurposing
 description: How medicines for diabetes, weight and heart disease affect mental health, including our MODIFY-SMI study.
 order: 2
-image: /assets/img/tile-45xfgihgm4vjizvjlzsexjlq6e9o.png
-image-alt: GLP-1 medicines and drug repurposing
-banner: /assets/img/banner-15qgjwk0lhawpwt31jmk3119pnuo.png
-banner-alt: Illustration of a medicine capsule on a chain of beads
 project-id: glp-1-medicines
 aliases:
 - /projects/1641-glp-1-medicines-and-drug-repurposing
@@ -19,6 +15,9 @@ match-terms:
 - metformin
 - repurpos
 - target trial
+art: glp
+colour: lilac
+image: /assets/img/share/glp-1-medicines.png
 ---
 
 ### MODIFY-SMI: GLP-1 medicines and mental health

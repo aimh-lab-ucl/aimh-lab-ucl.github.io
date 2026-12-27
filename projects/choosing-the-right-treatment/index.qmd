@@ -2,10 +2,6 @@
 title: Choosing the right treatment
 description: Using health records to predict which treatment is likely to work best for each person, with the fewest side effects.
 order: 0
-image: /assets/img/tile-95h5kn1sro6ef6zq426s4mplufgy.png
-image-alt: Choosing the right treatment
-banner: /assets/img/banner-98hz8k3xndd5q0p2o7e3q5rj3lis.png
-banner-alt: Illustration of one starting point branching into four paths, with one path highlighted
 project-id: choosing-the-right-treatment
 aliases:
 - /projects/1639-choosing-the-right-treatment
@@ -19,6 +15,9 @@ match-terms:
 - mood stabiliser
 - mood stabilizer
 - antipsychotic selection
+art: choose
+colour: plum
+image: /assets/img/share/choosing-the-right-treatment.png
 ---
 
 People with schizophrenia, bipolar disorder and other severe mental illnesses often try several medicines before they find one that suits them. Average results from clinical trials say little about how one person will respond, or which side effects they will have.

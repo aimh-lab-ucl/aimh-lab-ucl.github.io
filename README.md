@@ -51,7 +51,7 @@ To run the check yourself: *Actions* tab → *Weekly publications update* → *R
 
 ### Project pages
 
-Each project is a folder in `projects/`. The fields at the top set the tile on the home and Projects pages (`image`, `description`, `order`), the banner illustration (`banner`) and the `match-terms` the weekly update uses to suggest which project a new paper belongs to.
+Each project is a folder in `projects/`. The fields at the top set the tile on the home and Projects pages (`description`, `order`), its picture (`art`, a name from `scripts/art.py`), its colour (`colour`: aubergine, plum, teal, lilac, mint or pale), the preview picture for shared links (`image`) and the `match-terms` the weekly update uses to suggest which project a new paper belongs to.
 
 ## Preview on your own computer
 
@@ -66,9 +66,11 @@ quarto preview             # opens the site in your browser and refreshes as you
 
 | Path | What it is |
 |---|---|
-| `_quarto.yml` | Site settings: menu, footer, theme |
-| `assets/theme.scss`, `assets/site.css` | Colours, fonts and layout |
-| `assets/page.lua` | Adds banners, person headers and news dates from each page's front matter |
+| `_quarto.yml` | Site settings |
+| `scripts/theme.py` | The design: menu, banners, tiles, contact details and footer around every page |
+| `scripts/art.py` | The pictures |
+| `assets/site.css` | Colours, fonts and layout |
+| `assets/page.lua` | Adds person headers and news dates from each page's front matter |
 | `_listings/` | Templates for the news list, project tiles and people grid |
 | `scripts/build.py` | Makes a page for every publication and the lists on the Publications, project and home pages |
 | `scripts/update_publications.py` | The weekly ORCID and PubMed check |

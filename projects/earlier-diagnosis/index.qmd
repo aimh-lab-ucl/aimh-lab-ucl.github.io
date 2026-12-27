@@ -2,10 +2,6 @@
 title: Earlier, more accurate diagnosis
 description: Looking for the early signs of severe mental illness, so that people can be diagnosed and supported sooner.
 order: 4
-image: /assets/img/tile-5le77zw3bqbd8b2hp99gpgwpc0wp.png
-image-alt: Earlier, more accurate diagnosis
-banner: /assets/img/banner-3tlfvdp94exj4p3ayvzelw9gq2mg.png
-banner-alt: Illustration of a magnifying glass finding early signs along several timelines that lead to a diagnosis
 project-id: earlier-diagnosis
 aliases:
 - /projects/1642-earlier-more-accurate-diagnosis
@@ -18,6 +14,9 @@ match-terms:
 - delayed diagnosis
 - visual acuity
 - psychotic experiences
+art: diag
+colour: aubergine
+image: /assets/img/share/earlier-diagnosis.png
 ---
 
 Many people live with symptoms for years before they get the right diagnosis, and diagnoses often change. Someone first told they have psychosis, for example, may later be diagnosed with bipolar disorder or schizophrenia. Recognising illness earlier would mean earlier treatment.

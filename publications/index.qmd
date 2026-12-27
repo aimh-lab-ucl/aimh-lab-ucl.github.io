@@ -2,16 +2,16 @@
 title: "Publications"
 description: "Publications and preprints from the aiMH Lab in the UCL Division of Psychiatry: mental health data science, pharmacoepidemiology and digital psychiatry."
 image: /assets/img/share/publications.png
-banner: /assets/img/banner-z4ai16t5tbotrtwcuio6l9sys67n.png
-banner-alt: "Illustration of an open book"
+art: pubs2
+colour: plum
 ---
 
 Publications and preprints from the aiMH Lab, spanning mental health data science, pharmacoepidemiology and digital psychiatry. The list is updated every week from ORCID and PubMed.
 
 ```{=html}
 <div class="pub-tools">
-  <label class="visually-hidden" for="pub-search">Search publications</label>
-  <input id="pub-search" type="search" placeholder="Search by title, author, journal or year" autocomplete="off">
+  <label class="vh" for="pub-search">Search publications</label>
+  <input id="pub-search" class="se" type="search" placeholder="Search by title, author, journal or year" autocomplete="off">
   <span class="count" id="pub-count" aria-live="polite"></span>
 </div>
 ```
@@ -19,20 +19,26 @@ Publications and preprints from the aiMH Lab, spanning mental health data scienc
 {{< include ../_generated/publications.md >}}
 
 ```{=html}
+<button type="button" class="bt" id="pub-more" hidden>Show earlier years</button>
+<p id="pub-none" hidden>No papers match that search. Try fewer words, or an author’s surname.</p>
 <script>
 (function () {
-  const box = document.getElementById('pub-search');
-  const count = document.getElementById('pub-count');
+  const $ = id => document.getElementById(id);
+  const box = $('pub-search'), count = $('pub-count'), more = $('pub-more'), none = $('pub-none');
   const items = Array.from(document.querySelectorAll('.pub-list .pub'));
   const years = Array.from(document.querySelectorAll('.pub-year'));
+  const span = items.length + ' papers, ' + years[years.length - 1].textContent + ' to ' + years[0].textContent;
+  let all = false;                       // the two newest years show first; search always covers every year
   function update() {
     const q = box.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     let shown = 0;
     items.forEach(li => { const ok = q.every(w => li.dataset.search.includes(w)); li.hidden = !ok; if (ok) shown++; });
-    years.forEach(h => { const list = h.nextElementSibling; const any = list && Array.from(list.children).some(li => !li.hidden); h.hidden = !any; if (list) list.hidden = !any; });
-    count.textContent = q.length ? shown + ' of ' + items.length + ' publications' : items.length + ' publications';
+    years.forEach((h, i) => { const list = h.nextElementSibling; const any = Array.from(list.children).some(li => !li.hidden) && (q.length || all || i < 2); h.hidden = list.hidden = !any; });
+    more.hidden = all || q.length > 0; none.hidden = shown > 0;
+    count.textContent = q.length ? shown + (shown === 1 ? ' paper found' : ' papers found') : span;
   }
   box.addEventListener('input', update);
+  more.addEventListener('click', () => { const next = years[2]; all = true; update(); next.tabIndex = -1; next.focus(); });
   update();
 })();
 </script>
