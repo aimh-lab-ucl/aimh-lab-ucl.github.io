@@ -76,8 +76,14 @@ def draw(k,bg):
     if k=='mail':
         return sv(400,250,R(20,24,380,240,P)+f'<path d="M20 264L210 118 400 264Z" fill="{A}"/><path d="M20 24H400L210 178Z" fill="{M}"/>','xMaxYMax meet')
     if k=='people':
-        b=head('translate(0 62) scale(.33)',A,(M,L,T,G),A,L)+head('translate(212 62) scale(.33)',L,(A,T,G,M),L,A)+head('translate(424 62) scale(.33)',M,(L,P,A,T),M,A)
-        return sv(720,330,b,'xMaxYMax meet')
+        face='M238 900C250 806 232 728 176 656C118 580 82 486 86 392C96 192 250 60 440 60C612 60 728 172 736 322C738 362 730 388 739 415C748 442 777 486 800 523C809 538 804 551 790 556C776 561 763 563 762 573C761 583 773 592 773 604C773 614 763 618 756 623C765 629 771 639 767 651C763 662 752 666 754 679C757 692 765 703 763 720C759 752 729 768 692 768C650 768 612 770 588 796C566 821 558 860 565 900Z'
+        ln=lambda d,c,w: f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+        b=''
+        for i,(h,lc,mc,nc) in enumerate(((A,G,M,L),(L,G,T,P),(M,P,T,A))):
+            t=''.join(ln(d,lc,28) for d in ('M400 900V610L226 436V400','M400 900V540L300 440V276','M400 900V570L560 410V262','M400 900V650L640 410V392'))+ln('M400 900V206',mc,40)
+            t+=''.join(C(x,y,46,nc) for x,y in ((226,400),(300,276),(560,262),(640,392)))+C(400,206,62,mc)+C(400,206,25,h)
+            b+=f'<g transform="translate({298+i*212} 24) scale(-.34 .34)"><path d="{face}" fill="{h}"/>{t}</g>'
+        return sv(740,330,b,'xMaxYMax meet')
     if k=='tools':
         b=R(150,20,400,400,T)+R(80,70,420,400,L)+R(80,70,420,46,A)+''.join(C(108+i*30,93,9,c) for i,c in enumerate((M,G,L)))
         b+=''.join(an('bars',R(116+i*58,340-h,40,h+60,c),i*.05) for i,(h,c) in enumerate(((90,P),(150,T),(60,G),(180,A),(120,P),(168,T))))

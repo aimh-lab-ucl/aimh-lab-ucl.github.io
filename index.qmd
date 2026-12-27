@@ -32,7 +32,7 @@ include-in-header:
 <h1 class="visually-hidden">aiMH Lab: Applied Informatics for Mental Health, UCL</h1>
 
 ::: {.home-hero}
-![](/assets/img/logo-wordmark.png){.wordmark fig-alt="aiMH Lab: applied informatics for Mental Health" width="1000" height="316"}
+![](/assets/img/logo-wordmark.svg){.wordmark fig-alt="aiMH Lab: applied informatics for Mental Health" width="1617" height="540"}
 
 ::: {.lede}
 The **aiMH Lab** (Applied Informatics for Mental Health) is a research group in the Division of Psychiatry at University College London (UCL). We use data science and digital methods to improve outcomes for people with mental health problems.

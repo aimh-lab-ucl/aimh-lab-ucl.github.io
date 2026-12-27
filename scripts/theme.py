@@ -112,7 +112,7 @@ def home(body):
     fund = re.search(r'funders"?>.*?<p>(.*?)</p>', body, re.S).group(1)
     tiles = "".join(tile(p) for p in projects())
     links = "".join(f'<a href="{u}">{t}</a>' for t, u in LINKS)
-    return f"""<section class="in" style="padding-top:14px"><div class="hero"><h1 style="line-height:0"><img class="logo" src="/assets/img/logo-wordmark.png" width="1274" height="438" alt="aiMH Lab: Applied Informatics for Mental Health, UCL"></h1><div class="tx lede">{lede}</div></div></section>
+    return f"""<section class="in" style="padding-top:14px"><div class="hero"><h1 style="line-height:0"><img class="logo" src="/assets/img/logo-wordmark.svg" width="1617" height="540" alt="aiMH Lab: Applied Informatics for Mental Health, UCL"></h1><div class="tx lede">{lede}</div></div></section>
 <section class="in" style="padding-top:14px"><div class="rw">{heading_tile('news', 'Latest news', T, '/news/', 'All news', 'nwt')}<div class="nw">{news}</div></div></section>
 <section class="in" style="padding-top:14px"><div class="gr">{heading_tile('hub', 'aiMH Lab projects', A, '/projects/', 'About our projects')}{tiles}</div></section>
 <section class="in" style="padding-top:14px"><div class="rw">{heading_tile('pubs', 'Recent publications', P, '/publications/', 'All publications', 'tall')}<div class="pl2 side">{papers}</div></div></section>
