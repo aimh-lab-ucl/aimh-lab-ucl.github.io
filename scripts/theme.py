@@ -12,7 +12,7 @@ import re
 
 import yaml
 
-from art import A, G, L, M, P, T, draw, strip
+from art import A, G, L, M, P, T, draw, logo, strip
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 COLOUR = {"aubergine": A, "plum": P, "teal": T, "lilac": G, "mint": M, "pale": L}
@@ -25,6 +25,9 @@ LINKS = [("ORCID", "https://orcid.org/0000-0003-2286-3862"),
          ("LinkedIn", "https://www.linkedin.com/in/joseph-hayes-0327a51b1/"),
          ("GitHub", "https://github.com/ucl-dop-mhds")]
 MAIL = "".join(f"&#{ord(c)};" for c in "joseph.hayes" + chr(64) + "ucl.ac.uk")
+# the banner and logo pictures play once as the page opens, and again when pointed at or tapped
+REPLAY = ("<script>document.querySelectorAll('.hero .logo,.bn .pa').forEach(s=>{const f=()=>{const a=s.getAnimations({subtree:true});"
+          "if(a.every(x=>x.playState=='finished'))a.forEach(x=>{x.cancel();x.play()})};s.addEventListener('pointerenter',f);s.addEventListener('click',f)})</script>")
 esc = html.escape
 
 
@@ -112,7 +115,7 @@ def home(body):
     fund = re.search(r'funders"?>.*?<p>(.*?)</p>', body, re.S).group(1)
     tiles = "".join(tile(p) for p in projects())
     links = "".join(f'<a href="{u}">{t}</a>' for t, u in LINKS)
-    return f"""<section class="in" style="padding-top:14px"><div class="hero"><h1 style="line-height:0"><img class="logo" src="/assets/img/logo-wordmark.svg" width="1617" height="540" alt="aiMH Lab: Applied Informatics for Mental Health, UCL"></h1><div class="tx lede">{lede}</div></div></section>
+    return f"""<section class="in" style="padding-top:14px"><div class="hero"><h1 style="line-height:0">{logo((ROOT / "assets/img/logo-wordmark.svg").read_text())}</h1><div class="tx lede">{lede}</div></div></section>
 <section class="in" style="padding-top:14px"><div class="rw">{heading_tile('news', 'Latest news', T, '/news/', 'All news', 'nwt')}<div class="nw">{news}</div></div></section>
 <section class="in" style="padding-top:14px"><div class="gr">{heading_tile('hub', 'aiMH Lab projects', A, '/projects/', 'About our projects')}{tiles}</div></section>
 <section class="in" style="padding-top:14px"><div class="rw">{heading_tile('pubs', 'Recent publications', P, '/publications/', 'All publications', 'tall')}<div class="pl2 side">{papers}</div></div></section>
@@ -207,7 +210,7 @@ def apply(out):
         current, inner, full = page(path, body, title)
         f.write_text('<!DOCTYPE html>\n<html lang="en-GB"><head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n'
                      f"<title>{name}</title>\n" + "\n".join(keep) + f'\n<link rel="stylesheet" href="/assets/site.css?v={stamp}">\n</head>\n<body class="pg">'
-                     + header(current) + inner + footer(full) + "</body></html>\n")
+                     + header(current) + inner + footer(full) + (REPLAY if 'class="an' in inner else "") + "</body></html>\n")
         n += 1
     import shutil
     shutil.rmtree(out / "site_libs", ignore_errors=True)

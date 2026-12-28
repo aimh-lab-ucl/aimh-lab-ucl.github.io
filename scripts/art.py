@@ -3,6 +3,7 @@
 draw(name, background) returns one picture. Names: choose heart glp talk diag phone trans cris
 news hub pubs pubs2 mail people tools work. strip() is the pattern above the footer.
 """
+import re
 A, P, T = "#3C0261", "#6B2A93", "#0F766E"   # aubergine, plum, teal
 L, M, G = "#F4EEF9", "#8FD6CC", "#C9B3DC"   # pale lilac, mint, lilac
 E_='#E3D6EE'; DT='#0A544E'
@@ -10,6 +11,8 @@ def sv(w,h,b,al='xMidYMax meet',c='pa',alt=''): return f'<svg class="{c}" viewBo
 C=lambda x,y,r,c:f'<circle cx="{x}" cy="{y}" r="{r}" fill="{c}"/>'
 R=lambda x,y,w,h,c,rx=0:f'<rect x="{x}" y="{y}" width="{w}" height="{h}" fill="{c}"'+(f' rx="{rx}"' if rx else '')+'/>'
 def an(k,b,d=0,st=''): return f'<g class="an" style="--k:{k};--d:{d:.2f}s;{st}">{b}</g>'
+def grow_line(d,c,w,t0,t): return f'<path class="an" pathLength="1" style="--k:trace;--d:{t0:.2f}s;--t:{t}s;stroke-dasharray:1" d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
+def pop(b,d): return f'<g class="an pop" style="--k:grow;--d:{d:.2f}s;--t:.45s">{b}</g>'
 def head(tf,col,q,mid,wedge):
     return f'<g transform="{tf}"><path d="M80 960V360A360 360 0 0 1 800 360V430L860 560H800V640H770V690H800V740A70 70 0 0 1 730 810H560V960Z" fill="{col}"/><circle cx="420" cy="360" r="250" fill="{q[0]}"/><path d="M420 110A250 250 0 0 1 670 360H420Z" fill="{q[1]}"/><path d="M170 360A250 250 0 0 1 420 110V360Z" fill="{q[2]}"/><path d="M420 360H670A250 250 0 0 1 420 610Z" fill="{q[3]}"/><circle cx="420" cy="360" r="88" fill="{mid}"/><path d="M420 272A88 88 0 0 1 508 360H420Z" fill="{wedge}"/></g>'
 def bub(cx,cy,r,c): return f'<path d="M{cx-r} {cy+r*1.12:.0f}V{cy}A{r} {r} 0 1 1 {cx} {cy+r}H{cx-r*.42:.0f}Z" fill="{c}"/>'
@@ -77,12 +80,12 @@ def draw(k,bg):
         return sv(400,250,R(20,24,380,240,P)+f'<path d="M20 264L210 118 400 264Z" fill="{A}"/><path d="M20 24H400L210 178Z" fill="{M}"/>','xMaxYMax meet')
     if k=='people':
         face='M238 900C250 806 232 728 176 656C118 580 82 486 86 392C96 192 250 60 440 60C612 60 728 172 736 322C738 362 730 388 739 415C748 442 777 486 800 523C809 538 804 551 790 556C776 561 763 563 762 573C761 583 773 592 773 604C773 614 763 618 756 623C765 629 771 639 767 651C763 662 752 666 754 679C757 692 765 703 763 720C759 752 729 768 692 768C650 768 612 770 588 796C566 821 558 860 565 900Z'
-        ln=lambda d,c,w: f'<path d="{d}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="round"/>'
         b=''
-        for i,(h,lc,mc,nc) in enumerate(((A,G,M,L),(L,G,T,P),(M,P,T,A))):
-            t=''.join(ln(d,lc,28) for d in ('M400 900V610L226 436V400','M400 900V540L300 440V276','M400 900V570L560 410V262','M400 900V650L640 410V392'))+ln('M400 900V206',mc,40)
-            t+=''.join(C(x,y,46,nc) for x,y in ((226,400),(300,276),(560,262),(640,392)))+C(400,206,62,mc)+C(400,206,25,h)
-            b+=f'<g transform="translate({298+i*212} 24) scale(-.34 .34)"><path d="{face}" fill="{h}"/>{t}</g>'
+        for i,(h,lc,mc,nc) in enumerate(((A,G,M,L),(L,G,T,P),(M,P,T,A))):   # each head comes up, then its network grows
+            t0=.1+i*.22; t1=t0+.5
+            t=''.join(grow_line(d,lc,28,t1,.7) for d in ('M400 900V610L226 436V400','M400 900V540L300 440V276','M400 900V570L560 410V262','M400 900V650L640 410V392'))+grow_line('M400 900V206',mc,40,t1,.6)
+            t+=''.join(pop(C(x,y,46,nc),t1+.45+j*.07) for j,(x,y) in enumerate(((640,392),(560,262),(300,276),(226,400))))+pop(C(400,206,62,mc)+C(400,206,25,h),t1+.75)
+            b+=an('up',f'<g transform="translate({298+i*212} 24) scale(-.34 .34)"><path d="{face}" fill="{h}"/>{t}</g>',t0,'--t:.7s')
         return sv(740,330,b,'xMaxYMax meet')
     if k=='tools':
         b=R(150,20,400,400,T)+R(80,70,420,400,L)+R(80,70,420,46,A)+''.join(C(108+i*30,93,9,c) for i,c in enumerate((M,G,L)))
@@ -90,8 +93,21 @@ def draw(k,bg):
         return sv(620,340,b)
     if k=='work':
         per=lambda x,y,s,c:f'<circle cx="{x}" cy="{y}" r="{62*s:.0f}" fill="{c}"/><path d="M{x-118*s:.0f} 340V{y+196*s:.0f}A{118*s:.0f} {118*s:.0f} 0 0 1 {x+118*s:.0f} {y+196*s:.0f}V340Z" fill="{c}"/>'
-        b=per(196,96,1,A)+per(388,122,.92,T)+C(512,86,58,L)+f'<path d="M512 54V118M480 86H544" stroke="{P}" stroke-width="18"/>'
+        # one person is there, a second comes to join them, then the plus sign appears
+        b=an('up',per(196,96,1,A),.1,'--t:.6s')+an('join',per(388,122,.92,T),.65,'--t:.9s')
+        b+=pop(C(512,86,58,L)+an('quarter',f'<path d="M512 54V118M480 86H544" stroke="{P}" stroke-width="18"/>',1.5,'--t:.6s;transform-origin:512px 86px'),1.4)
         return sv(620,340,b)
+def logo(svg):
+    """The logo file's own shapes, timed: the profile is drawn, the network grows, then both green rings open."""
+    trace=lambda d,t: ('an','trace',d,t); node=lambda d: ('an pop','grow',d,.45)
+    tree=.55; mark=[trace(tree,.8)]*4+[trace(tree,.8)]+[node(tree+.62+i*.08) for i in (3,2,1,0)]+[node(1.75)]+[trace(.15,1.3),node(0),node(1.35)]
+    parts=re.findall(r'<(?:path|circle)\b[^>]*?/>',svg); ring=[p for p in parts if p.startswith('<circle')][-1]
+    times=dict(zip(parts[:len(mark)],mark)); assert len(times)==len(mark) and ring not in times; times[ring]=node(1.95)
+    def shape(m):
+        if m[0] not in times: return m[0]
+        cls,k,d,t=times[m[0]]; line=' pathLength="1"' if k=='trace' else ''
+        return m[0].replace(' ',f' class="{cls}"{line} style="--k:{k};--d:{d:.2f}s;--t:{t}s{";stroke-dasharray:1" if line else ""}" ',1)
+    return re.sub(r'<(?:path|circle)\b[^>]*?/>',shape,svg).replace('<svg ','<svg class="logo" ',1)
 def strip():
     """The projects pattern as a band across the foot of every page."""
     s=72; q=lambda c,o:f'<path d="{ {"tl":"M0 0H72A72 72 0 0 1 0 72Z","tr":"M72 0V72A72 72 0 0 1 0 0Z","bl":"M0 72V0A72 72 0 0 1 72 72Z","br":"M72 72H0A72 72 0 0 1 72 0Z"}[o]}" fill="{c}"/>'
