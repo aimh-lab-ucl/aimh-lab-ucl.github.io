@@ -185,6 +185,12 @@ def page(path, body, title):
     return current, f'<section class="in" style="padding-top:28px"><div class="plain tx"><h1>{title}</h1>{lead}</div></section><section class="in tx body">{flatten(body)}</section>', True
 
 
+def versioned(m):
+    """Give a link-preview picture a new address when it changes, so LinkedIn and others fetch it again."""
+    f = ROOT / m[1].lstrip("/")
+    return f"{m[1]}?v={hashlib.sha1(f.read_bytes()).hexdigest()[:8]}" if f.exists() else m[1]
+
+
 def apply(out):
     css = ROOT / "assets" / "site.css"
     stamp = hashlib.sha1(css.read_bytes()).hexdigest()[:8]
@@ -199,6 +205,7 @@ def apply(out):
         keep = re.findall(r"<meta (?!charset|name=\"(?:generator|viewport))[^>]*>", head)
         keep += re.findall(r'<link [^>]*rel="(?:icon|preload|apple-touch-icon|canonical|alternate)"[^>]*>', head)
         keep += re.findall(r'<script type="application/ld\+json">.*?</script>', head, re.S)
+        keep = [re.sub(r"(/assets/img/share/[\w-]+\.png)", versioned, k) if k.startswith("<meta") else k for k in keep]
         name = re.search(r"<title>(.*?)</title>", head, re.S).group(1)
         body = re.search(r"<body[^>]*>(.*)</body>", rest, re.S).group(1)
         body = re.sub(r'<script id="quarto-html-after-body".*?</script>', "", body, flags=re.S)
